@@ -7,16 +7,6 @@ no full-disk sync).
 
 ## Install
 
-The first cask ships with the first notarized release. Until then, build
-from source:
-
-```bash
-xcode-select --install
-make install
-```
-
-Once the tap goes live:
-
 ```bash
 brew tap sulthonzh/tap
 brew trust sulthonzh/tap
@@ -26,4 +16,11 @@ brew install --cask sulthonzh/tap/openmount
 (The `brew trust` step is required by Homebrew 7's tap-trust model; older
 Homebrew versions skip it.)
 
-Apple Silicon only for the first release; a universal build is planned.
+Current release: 0.3.0 (Apple Silicon). The binary is ad-hoc signed while
+the Apple Developer Program enrollment is pending; the cask clears the
+macOS quarantine attribute after install (Homebrew prints a short
+disclosure when it does), so the app launches without Gatekeeper
+friction, and the download is sha256-pinned and built by public CI from
+fully public source. Releases switch to notarized artifacts automatically
+once signing is configured upstream. Building from source is always
+available in the main repository.
