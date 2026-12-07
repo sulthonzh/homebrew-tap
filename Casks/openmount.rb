@@ -16,7 +16,9 @@ cask "openmount" do
     is sha256-pinned and built by public CI from fully public source.
   EOS
 
-  postflight do
-    system("xattr", "-d", "com.apple.quarantine", "/Applications/OpenMount.app")
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-d", "com.apple.quarantine", "/Applications/OpenMount.app"],
+        must_succeed: false
   end
 end
