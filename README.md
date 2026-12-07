@@ -18,7 +18,12 @@ make install
 Once the tap goes live:
 
 ```bash
+brew tap sulthonzh/tap
+brew trust sulthonzh/tap
 brew install --cask sulthonzh/tap/openmount
 ```
+
+(The `brew trust` step is required by Homebrew 7's tap-trust model; older
+Homebrew versions skip it.)
 
 Apple Silicon only for the first release; a universal build is planned.
