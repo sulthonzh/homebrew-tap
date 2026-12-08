@@ -1,6 +1,6 @@
 cask "openmount" do
-  version "0.3.1"
-  sha256 "4a4bd96cbe3f3d70cf1d9b7e4b6d17f0099147f646840342eaf0aeb930ae867a"
+  version "0.3.2"
+  sha256 "aa1dd2d9c1c79cf91c9eeeb0702edb449b1be1643af2c1e1e4362352d401a1d4"
   url "https://github.com/sulthonzh/openmount/releases/download/v#{version}/OpenMount-#{version}-macos.zip"
   name "OpenMount"
   desc "Mounts Google Drive, OneDrive, Dropbox, S3 and SFTP as native /Volumes drives via rclone"
