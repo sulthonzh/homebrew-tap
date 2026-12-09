@@ -16,11 +16,11 @@ brew install --cask sulthonzh/tap/openmount
 (The `brew trust` step is required by Homebrew 7's tap-trust model; older
 Homebrew versions skip it.)
 
-Current release: 0.3.0 (Apple Silicon). The binary is ad-hoc signed while
-the Apple Developer Program enrollment is pending; the cask clears the
-macOS quarantine attribute after install (Homebrew prints a short
-disclosure when it does), so the app launches without Gatekeeper
-friction, and the download is sha256-pinned and built by public CI from
-fully public source. Releases switch to notarized artifacts automatically
-once signing is configured upstream. Building from source is always
-available in the main repository.
+Current release: 0.3.x (Apple Silicon). The binary is ad-hoc signed;
+the project deliberately never enrolls in the Apple Developer Program,
+and the cask clears the macOS quarantine attribute after install
+(Homebrew prints a short disclosure when it does), so the app launches
+without Gatekeeper friction. The download is sha256-pinned and built
+by public CI from fully public source. Anyone who wants a notarized
+build can fork under MIT and bring their own Developer ID. Building
+from source is always available in the main repository.
