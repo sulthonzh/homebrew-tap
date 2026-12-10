@@ -19,9 +19,15 @@ cask "openmount" do
     own Developer ID.
   EOS
 
-  postflight do
-    system_command "/usr/bin/xattr",
-      args: ["-r", "-d", "com.apple.quarantine", "#{HOMEBREW_PREFIX}/caskroom/openmount/#{version}/OpenMount.app"],
-      must_succeed: false
+  postflight_steps do
+    # Target the installed app (appdir), not the caskroom staging path:
+    # postflight runs after the app artifact has moved to /Applications,
+    # so the staged copy is no longer the one Gatekeeper checks. The
+    # quarantine attribute only appears on browser downloads; brew's own
+    # downloads do not carry it, so this step is defensive and must not
+    # fail the install when the attribute is absent.
+    run "/usr/bin/xattr",
+        args: ["-r", "-d", "com.apple.quarantine", "{{appdir}}/OpenMount.app"],
+        must_succeed: false
   end
 end
