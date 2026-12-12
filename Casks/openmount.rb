@@ -1,6 +1,6 @@
 cask "openmount" do
-  version "0.5.0"
-  sha256 "8ed34fe992481b3e18fe90b855aa11a2ea75428367e8031c10f318642dea39ec"
+  version "0.6.0"
+  sha256 "9d370b7e28017960b29f4c28879a907019054ca4aa8ab2c30f26b539663aae8c"
   url "https://github.com/sulthonzh/openmount/releases/download/v#{version}/OpenMount-#{version}-macos.zip"
   name "OpenMount"
   desc "Mounts Google Drive, OneDrive, Dropbox, S3 and SFTP as native /Volumes drives via rclone"
@@ -8,6 +8,8 @@ cask "openmount" do
   depends_on macos: :ventura
 
   app "OpenMount.app"
+
+  uninstall quit: "org.openmount.app"
 
   caveats <<~EOS
     The release binary is ad-hoc signed; this project never enrolls in
