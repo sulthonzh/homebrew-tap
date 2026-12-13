@@ -1,6 +1,6 @@
 cask "openmount" do
-  version "0.7.0"
-  sha256 "97eaf55d523fde24804a7cc5031209aab85008e32cac9781c985a37c4c4d4f92"
+  version "0.8.0"
+  sha256 "6c25ee6fb948ec835e0ab3ad760f69fadd5e3feb24831721355f69fa156dc65c"
 
   url "https://github.com/sulthonzh/openmount/releases/download/v#{version}/OpenMount-#{version}-macos.zip"
   name "OpenMount"

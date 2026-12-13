@@ -16,7 +16,7 @@ brew install --cask sulthonzh/tap/openmount
 (The `brew trust` step is required by Homebrew 7's tap-trust model; older
 Homebrew versions skip it.)
 
-Current release: 0.7.0 (universal binary, Apple Silicon + Intel).
+Current release: 0.8.0 (universal binary, Apple Silicon + Intel). The startup orphan sweep now retires stray rclone processes from dead sessions at every launch.
 The binary is ad-hoc signed;
 the project deliberately never enrolls in the Apple Developer Program,
 and the cask clears the macOS quarantine attribute after install
